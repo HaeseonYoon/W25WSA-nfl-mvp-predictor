@@ -1,0 +1,6 @@
+season,player,team,mvp_winner,predicted,predicted_probability,predicted_rank
+2024,Lamar Jackson,BAL,0,1,0.8252765790089888,1.0
+2024,Jared Goff,DET,0,1,0.7251850295676663,2.0
+2024,Joe Burrow,CIN,0,0,0.301727956948877,3.0
+2024,Josh Allen,BUF,1,0,0.2878083767984041,4.0
+2024,Saquon Barkley,PHI,0,0,0.2718489257098562,5.0
